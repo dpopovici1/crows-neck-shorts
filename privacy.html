@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Roblox-shorts uploader privacy policy</title>
+<meta name="claude:search" content="Privacy policy for roblox-shorts uploader, a single-channel tool that uploads its operator's own animated Roblox Shorts to YouTube through the YouTube Data API. It explains what YouTube data the tool uses, where it is stored, how to revoke access and how to ask for deletion. A plain black-on-white legal page.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#16171a,#e8e9eb);--soft:light-dark(#55585e,#a6a9ae);--rule:light-dark(#dcdde0,#2c2e31);--link:light-dark(#0b57d0,#8ab4f8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Inter",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,16px)}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.08;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:20px;line-height:1.25;margin:36px 0 8px}
+p,li{margin:0 0 12px}
+ul{padding-left:22px;margin:0 0 12px}
+a{color:var(--link);overflow-wrap:anywhere}
+.meta{color:var(--soft);margin:0 0 28px}
+.sum{border-top:2px solid var(--ink);border-bottom:1px solid var(--rule);padding:18px 0;margin:0 0 8px}
+.sum p{margin:0}
+footer{border-top:1px solid var(--rule);margin-top:44px;padding-top:16px;color:var(--soft);font-size:14px}
+.home{display:inline-flex;align-items:center;min-height:44px;margin:0 0 18px;font-weight:600}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:3px}
+</style>
+</head>
+<body>
+<main>
+<a class="home" href="./">← roblox-shorts uploader home</a>
+<h1>Privacy policy: roblox-shorts uploader</h1>
+<p class="meta">Last updated 18 December 2026</p>
+
+<div class="sum">
+<p><strong>In short:</strong> roblox-shorts uploader is a private tool run by one person, Dumitru (Dima) Popovici, to upload their own animated Roblox videos to their own YouTube channel and TikTok account. It uses YouTube API Services and the TikTok Content Posting API. It is not offered to anyone else, collects no data about viewers or other users, uses no cookies, and shares nothing with third parties.</p>
+</div>
+
+<h2>Who runs this tool</h2>
+<p>The tool ("roblox-shorts uploader", the "API Client") is operated by Dumitru Popovici as an individual. Its only user is the operator, signed in with the operator's own Google account, uploading to the operator's own YouTube channel.</p>
+
+<h2>Use of YouTube API Services</h2>
+<p>This tool uses YouTube API Services to upload videos and read basic information about the operator's own channel. By using it, you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Use of TikTok APIs</h2>
+<p>The tool also uses TikTok Login Kit and the TikTok Content Posting API to post the operator's own videos to the operator's own TikTok account. It asks TikTok for three permissions: <code>user.info.basic</code> (to read the account's name and confirm posts go to the right account), <code>video.upload</code> (to send a video to the TikTok inbox as a draft) and <code>video.publish</code> (to post a video with its caption and privacy setting). TikTok's handling of data is described in the <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok Privacy Policy</a>. The TikTok sign-in token is stored in a local file on the operator's computer and sent only to TikTok; post records (post ID, link, caption, time) are kept in the video's local project folder. Access can be revoked in the TikTok app under Settings and privacy &gt; Security &gt; Apps and services. No TikTok data is sold, shared or used for advertising.</p>
+
+<h2>What data the tool accesses</h2>
+<p>When the operator signs in with Google, the tool asks for two permissions:</p>
+<ul>
+<li><strong>Upload videos</strong> (<code>youtube.upload</code>): to publish videos the operator made, with their title, description and tags.</li>
+<li><strong>View the YouTube account</strong> (<code>youtube.readonly</code>): to read the channel's ID and name, to confirm uploads go to the right channel, and to check an uploaded video's processing status.</li>
+</ul>
+<p>The tool does not read comments, subscribers, viewer data, watch history, analytics or any other channel's data, and it does not access other Google services.</p>
+
+<h2>What is stored, and where</h2>
+<ul>
+<li><strong>Sign-in token:</strong> Google's access and refresh token are stored in a single file on the operator's own computer. They are never sent anywhere except to Google.</li>
+<li><strong>Upload records:</strong> for each upload, the video ID, link, title, privacy setting and upload time are saved in that video's local project folder, so the tool never uploads the same video twice.</li>
+<li>No YouTube data is stored on any server, in any database or in the cloud by this tool.</li>
+</ul>
+
+<h2>How the data is used and shared</h2>
+<p>YouTube data is used only to upload the operator's videos and confirm they arrived. It is not sold, shared, combined with other data, or used for advertising or profiling. Other services the operator uses to make videos (for example, text or voice generation) receive the script text only, never YouTube data.</p>
+
+<h2>Cookies and tracking</h2>
+<p>The tool is a command-line program. It sets no cookies and uses no tracking, analytics or device identifiers. This page sets no cookies either.</p>
+
+<h2>Keeping and deleting data</h2>
+<ul>
+<li>The sign-in token is kept until access is revoked or the token file is deleted. Google may also expire it on its own.</li>
+<li>Upload records are kept for as long as the video's project folder exists, and are deleted with it.</li>
+<li>The tool keeps no other YouTube data. Channel name and processing status are read, shown on screen and not saved.</li>
+</ul>
+
+<h2>Revoking access</h2>
+<p>Access can be revoked at any time on the Google security settings page: <a href="https://security.google.com/settings/security/permissions">security.google.com/settings/security/permissions</a>. After revoking, the tool can no longer upload or read anything until it is signed in again. To have any stored records deleted, contact the operator below.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top will be updated. Material changes take effect only once published on this page.</p>
+
+<h2>Contact</h2>
+<p>Dumitru Popovici: <a href="mailto:dima@obvioussite.com">dima@obvioussite.com</a> (dima@obvioussite.com)</p>
+
+<footer>YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd. Roblox is a trademark of Roblox Corporation. This tool is not affiliated with or endorsed by either.</footer>
+</main>
+</body>
+</html>
